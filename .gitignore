@@ -1,0 +1,23 @@
+# generated packages
+dist/*.zip
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Blender backups / autosaves
+*.blend1
+*.blend[0-9]
+*.blend@
+quit.blend
+# macOS
+.DS_Store
+
+# internal: development notes, tests, test scenes, agent config
+docs/
+tests/
+test-scenes/
+tools/run_tests.py
+CLAUDE.md
+AGENTS.md
+.claude/
+.codex/
